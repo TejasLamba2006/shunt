@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.69.0](https://github.com/pleaseai/shunt/compare/v0.68.0...v0.69.0) (2026-12-23)
+
+
+### Features
+
+* **routing:** return escalated sessions to the weak model ([#946](https://github.com/pleaseai/shunt/issues/946)) ([7f88f9d](https://github.com/pleaseai/shunt/commit/7f88f9d5e3c7382cbadba81c60a2e4efcdd52f14)), closes [#940](https://github.com/pleaseai/shunt/issues/940)
+* **routing:** support decision models as the routing judge ([#953](https://github.com/pleaseai/shunt/issues/953)) ([7e3852a](https://github.com/pleaseai/shunt/commit/7e3852a3ebe3c81959ec1c82802a6705af43313d))
+* **routing:** tune how the LLM classifier treats unmatched requests and images ([#950](https://github.com/pleaseai/shunt/issues/950)) ([1221cab](https://github.com/pleaseai/shunt/commit/1221cabf608558271268c19085d8f0bbe88a51a6))
+* **routing:** upgrade Switchyard to 0.5.0 ([#944](https://github.com/pleaseai/shunt/issues/944)) ([7ac1c00](https://github.com/pleaseai/shunt/commit/7ac1c000942a59994b0951a2f05d60494f486a04))
+
 ## [0.68.0](https://github.com/pleaseai/shunt/compare/v0.67.0...v0.68.0) (2026-12-21)
 
 
